@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo degradado animado pastel */
+body {
+    background: linear-gradient(270deg, #dff6ff, #fce1ff, #e6ffe9, #fff4d6);
+    background-size: 800% 800%;
+    animation: fondoAnimado 15s ease infinite;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+/* Animación del fondo */
+@keyframes fondoAnimado {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #004e75;
+    margin-bottom: 5px;
+    font-size: 32px;
+}
+
+p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Tarjetas */
+.card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 18px;
+    width: 420px;
+    margin: 20px auto;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px) scale(1.01);
+}
+
+/* Labels */
+label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.25s;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: #009fe3;
+    box-shadow: 0 0 8px #009fe355;
+    transform: scale(1.02);
+}
+
+/* Botón */
+button {
+    margin-top: 18px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #009fe3, #007bb5);
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #007bb5, #005b8a);
+    transform: scale(1.05);
+}
+
+/* Resultado */
+#resultado h2 {
+    text-align: center;
+    color: #007bb5;
+    margin-bottom: 10px;
+}
+
+#litros {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Canvas */
+canvas {
+    margin-top: 15px;
+    border-radius: 12px;
+    width: 100%;
+    background: #f9fcff;
+    border: 1px solid #ccc;
+}
+
+/* Responsive (para celular) */
+@media (max-width: 500px) {
+    .card {
+        width: 90%;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}

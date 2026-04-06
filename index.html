@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>AguaFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>💧 AguaFlow</h1>
+<p style="text-align:center; color:#555;">
+    Calculadora inteligente de consumo de agua
+</p>
+
+<div class="card">
+
+    <label>Actividad:</label>
+    <select id="actividad">
+        <option value="ducha">🚿 Ducha</option>
+        <option value="lavamanos">🧼 Lavamanos</option>
+        <option value="lavadora">🧺 Lavadora</option>
+        <option value="riego">🌱 Riego</option>
+        <option value="fuga">⚠️ Fuga</option>
+    </select>
+
+    <label>Tiempo inicial (min):</label>
+    <input type="number" id="inicio" step="0.1" placeholder="Ej: 0">
+
+    <label>Tiempo final (min):</label>
+    <input type="number" id="fin" step="0.1" placeholder="Ej: 10">
+
+    <button onclick="calcular()">Calcular consumo</button>
+
+</div>
+
+<div id="resultado" class="card" style="display:none;">
+    <h2>Resultado</h2>
+    <p id="litros"></p>
+    <canvas id="grafica" width="500" height="300"></canvas>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
